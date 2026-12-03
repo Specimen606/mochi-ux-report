@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#fff8ee"/>
+  <rect y="400" width="800" height="100" fill="#efdfca"/>
+  <g stroke="#6b4a35" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- cart -->
+    <rect x="470" y="185" width="260" height="165" rx="12" fill="#c8553d"/>
+    <rect x="450" y="170" width="300" height="22" rx="8" fill="#8a5a2b"/>
+    <circle cx="520" cy="365" r="20" fill="#3d2c20"/>
+    <circle cx="690" cy="365" r="20" fill="#3d2c20"/>
+    <!-- awning -->
+    <path d="M450 170 L480 120 H720 L750 170 Z" fill="#e0a33d"/>
+    <path d="M510 170 L535 120 M575 170 L590 120 M640 170 L645 120 M705 170 L700 120" fill="none"/>
+    <!-- signs -->
+    <rect x="490" y="78" width="60" height="38" rx="6" fill="#fffdf9"/>
+    <rect x="570" y="78" width="60" height="38" rx="6" fill="#fffdf9"/>
+    <rect x="650" y="78" width="60" height="38" rx="6" fill="#fffdf9"/>
+    <path d="M505 92 h30 M505 102 h22 M585 92 h30 M585 102 h18 M665 92 h30 M665 102 h24" stroke="#c8553d" stroke-width="3"/>
+    <!-- steam -->
+    <path d="M560 168 q-12 -18 0 -34 q12 -16 0 -32" fill="none" stroke="#bfa88f" stroke-width="3"/>
+    <path d="M620 168 q-12 -18 0 -34 q12 -16 0 -32" fill="none" stroke="#bfa88f" stroke-width="3"/>
+    <!-- owner -->
+    <circle cx="600" cy="150" r="24" fill="#f2c9a0"/>
+    <path d="M576 150 q24 -34 48 0" fill="#3d2c20" stroke="none"/>
+    <rect x="572" y="172" width="56" height="52" rx="12" fill="#4f7c5e"/>
+    <!-- bucket -->
+    <rect x="420" y="305" width="52" height="72" rx="7" fill="#6b8e4e"/>
+    <path d="M420 322 h52" fill="none"/>
+    <path d="M446 305 v-12 h24" fill="none"/>
+    <!-- tissue & gloves -->
+    <rect x="690" y="315" width="48" height="36" rx="6" fill="#fffdf9"/>
+    <path d="M702 315 v-8 h24 v8" fill="none"/>
+    <rect x="640" y="322" width="38" height="29" rx="5" fill="#e0a33d"/>
+    <!-- queue arrows -->
+    <path d="M90 420 h150 M210 414 l18 6 -18 6" fill="none" stroke="#c8553d" stroke-width="5"/>
+    <path d="M280 420 h120 M370 414 l18 6 -18 6" fill="none" stroke="#c8553d" stroke-width="5"/>
+    <path d="M110 445 h420" fill="none" stroke="#d9c3a8" stroke-width="4" stroke-dasharray="12 10"/>
+    <!-- people -->
+    <g>
+      <circle cx="125" cy="300" r="26" fill="#f2c9a0"/>
+      <path d="M99 300 q26 -38 52 0" fill="#3d2c20" stroke="none"/>
+      <rect x="95" y="326" width="60" height="72" rx="16" fill="#7a9cc4"/>
+    </g>
+    <g>
+      <circle cx="240" cy="292" r="24" fill="#f4d2b0"/>
+      <path d="M216 292 q24 -36 48 0" fill="#5a3a2a" stroke="none"/>
+      <rect x="212" y="316" width="56" height="70" rx="15" fill="#9b7bb5"/>
+    </g>
+    <g>
+      <circle cx="350" cy="304" r="25" fill="#efc39a"/>
+      <path d="M325 304 q25 -36 50 0" fill="#2f2a26" stroke="none"/>
+      <rect x="322" y="329" width="58" height="68" rx="15" fill="#6b8e4e"/>
+    </g>
+  </g>
+  <g fill="#c8553d" opacity="0.9">
+    <circle cx="420" cy="165" r="5"/><circle cx="445" cy="145" r="4"/><circle cx="405" cy="135" r="3"/>
+  </g>
+</svg>

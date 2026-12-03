@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#fff8ee"/>
+  <rect y="400" width="800" height="100" fill="#efdfca"/>
+  <g stroke="#6b4a35" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+    <!-- cart left -->
+    <rect x="80" y="210" width="230" height="150" rx="12" fill="#c8553d"/>
+    <rect x="65" y="196" width="260" height="20" rx="8" fill="#8a5a2b"/>
+    <circle cx="125" cy="368" r="18" fill="#3d2c20"/>
+    <circle cx="270" cy="368" r="18" fill="#3d2c20"/>
+    <path d="M65 196 L90 150 H300 L325 196 Z" fill="#e0a33d"/>
+    <circle cx="205" cy="178" r="22" fill="#f2c9a0"/>
+    <path d="M183 178 q22 -32 44 0" fill="#3d2c20" stroke="none"/>
+    <rect x="179" y="198" width="52" height="48" rx="12" fill="#4f7c5e"/>
+    <!-- owner hand offering wipe -->
+    <path d="M225 230 q45 -10 70 20" fill="none" stroke="#f2c9a0" stroke-width="12"/>
+    <rect x="288" y="238" width="34" height="24" rx="4" fill="#fffdf9"/>
+    <!-- customer -->
+    <circle cx="535" cy="245" r="34" fill="#f4d2b0"/>
+    <path d="M501 245 q34 -48 68 0" fill="#5a3a2a" stroke="none"/>
+    <rect x="492" y="279" width="86" height="110" rx="22" fill="#7a9cc4"/>
+    <!-- phone -->
+    <rect x="585" y="255" width="52" height="86" rx="8" fill="#3d2c20"/>
+    <rect x="591" y="264" width="40" height="66" rx="3" fill="#fffdf9"/>
+    <circle cx="611" cy="329" r="4" fill="#6b4a35"/>
+    <!-- mochi in other hand -->
+    <circle cx="475" cy="302" r="22" fill="#fff4e0"/>
+    <path d="M455 302 q20 24 40 0" fill="none" stroke="#e0a33d" stroke-width="4"/>
+    <!-- wet wipe received -->
+    <rect x="430" y="322" width="32" height="24" rx="4" fill="#fffdf9"/>
+    <!-- friend behind -->
+    <circle cx="680" cy="270" r="26" fill="#efc39a"/>
+    <path d="M654 270 q26 -38 52 0" fill="#2f2a26" stroke="none"/>
+    <rect x="650" y="296" width="60" height="88" rx="18" fill="#9b7bb5"/>
+  </g>
+  <!-- hearts and sparkles -->
+  <g fill="#c8553d" opacity="0.9">
+    <path d="M380 150 q10 -16 20 0 q10 -16 20 0 q0 18 -20 30 q-20 -12 -20 -30 Z"/>
+    <circle cx="340" cy="120" r="5"/><circle cx="470" cy="110" r="4"/>
+  </g>
+  <g fill="#e0a33d">
+    <path d="M700 140 l6 14 14 6 -14 6 -6 14 -6 -14 -14 -6 14 -6 Z"/>
+    <path d="M430 90 l5 11 11 5 -11 5 -5 11 -5 -11 -11 -5 11 -5 Z"/>
+  </g>
+</svg>

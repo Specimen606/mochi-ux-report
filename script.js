@@ -4,7 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const modeBtn = document.getElementById('modeBtn');
 
   const revealTargets = document.querySelectorAll(
-    '.sec-head, .source-card, .quote, .swot-col, .persona-card, .journey-card, .blueprint, .insight, .solution-group, .sop-strip, .timeline, .actions, .budget-card, .calc-card, .kpi, .comic-script'
+    '.sec-head, .comic-panel, .source-card, .quote, .swot-col, .persona-card, .journey-card, .blueprint, .insight, .solution-group, .sop-strip, .timeline, .actions, .budget-card, .calc-card, .kpi, .comic-script'
   );
   revealTargets.forEach((el) => el.setAttribute('data-reveal', ''));
 

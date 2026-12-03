@@ -125,6 +125,32 @@ a { color: inherit; text-decoration: none; }
 .scroll-hint::after { content: "↓"; display: block; text-align: center; margin-top: 4px; animation: bob 1.6s infinite; }
 @keyframes bob { 0%,100% { transform: translateY(0); } 50% { transform: translateY(6px); } }
 
+/* COMIC */
+.comic-section { background: #f6ead9; }
+.comic-strip { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.comic-panel { position: relative; background: var(--paper); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; box-shadow: var(--shadow); }
+.comic-panel img { width: 100%; display: block; aspect-ratio: 8 / 5; object-fit: cover; background: #fff8ee; }
+.bubble {
+  position: absolute; top: 14px; left: 14px; max-width: 72%;
+  background: #fffdf9; border: 2px solid var(--accent); border-radius: 14px;
+  padding: 9px 14px; font-size: 14px; font-weight: 700; line-height: 1.5;
+  box-shadow: 0 6px 18px rgba(43,33,24,.14);
+}
+.bubble::after {
+  content: ""; position: absolute; left: 22px; bottom: -9px;
+  border-left: 9px solid transparent; border-right: 9px solid transparent; border-top: 9px solid var(--accent);
+}
+.bubble.right { left: auto; right: 14px; }
+.bubble.right::after { left: auto; right: 22px; }
+.panel-cap { padding: 14px 18px 16px; background: var(--paper); border-top: 1px solid var(--line); }
+.panel-cap span { font-size: 12px; font-weight: 800; color: var(--accent); letter-spacing: .06em; }
+.panel-cap p { margin: 4px 0 0; font-size: 13px; color: var(--muted); }
+.comic-badge {
+  position: absolute; right: 14px; bottom: 92px;
+  background: var(--ink); color: var(--gold); border-radius: 999px;
+  padding: 6px 12px; font-size: 12px; font-weight: 700;
+}
+
 /* METHOD */
 .source-card {
   background: var(--paper); border: 1px solid var(--line); border-radius: 22px;
@@ -317,7 +343,8 @@ body.presentation .mode-hint { display: block; }
   .section { padding: 64px 0; }
   .topbar { padding: 12px 16px; }
   .brand-text { display: none; }
-  .swot-grid, .persona-grid, .roi-grid, .kpi-grid, .journey-notes, .gap-grid { grid-template-columns: 1fr; }
+  .swot-grid, .persona-grid, .roi-grid, .kpi-grid, .journey-notes, .gap-grid, .comic-strip { grid-template-columns: 1fr; }
+  .bubble { font-size: 13px; max-width: 80%; }
   .hero-stats { grid-template-columns: 1fr 1fr; }
   .pipeline { flex-direction: column; }
   .pipe-arrow { transform: rotate(90deg); align-self: center; }

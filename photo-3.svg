@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#bfe3f5"/>
+  <rect y="430" width="800" height="170" fill="#e8dcc8"/>
+  <!-- pink truck -->
+  <g stroke="#6b4a35" stroke-width="4" stroke-linejoin="round">
+    <rect x="500" y="150" width="260" height="230" rx="20" fill="#e56b8a"/>
+    <path d="M500 230 h260" fill="none"/>
+    <rect x="530" y="180" width="90" height="45" rx="8" fill="#fff8ee"/>
+    <circle cx="560" cy="400" r="34" fill="#3d2c20"/>
+    <circle cx="710" cy="400" r="34" fill="#3d2c20"/>
+    <rect x="500" y="300" width="260" height="60" fill="#c8553d"/>
+  </g>
+  <!-- distant people and scooter -->
+  <g opacity="0.55" stroke="#6b4a35" stroke-width="3">
+    <circle cx="90" cy="390" r="18" fill="#f2c9a0"/>
+    <rect x="70" y="408" width="40" height="55" rx="12" fill="#7a9cc4"/>
+    <circle cx="790" cy="395" r="16" fill="#efc39a"/>
+    <rect x="772" y="411" width="36" height="50" rx="11" fill="#6b8e4e"/>
+    <circle cx="300" cy="430" r="22" fill="#3d2c20"/>
+    <circle cx="380" cy="430" r="22" fill="#3d2c20"/>
+    <path d="M300 430 h45 l25 -35 h35" fill="none"/>
+  </g>
+  <!-- hand -->
+  <g stroke="#6b4a35" stroke-width="4" stroke-linejoin="round">
+    <path d="M300 600 q-10 -90 55 -135 q35 -24 95 -24 q60 0 95 24 q65 45 55 135 Z" fill="#f2c9a0"/>
+    <path d="M350 480 q55 -35 110 0" fill="none" stroke="#d8a97f" stroke-width="3"/>
+  </g>
+  <!-- kraft paper wrapper -->
+  <g stroke="#8a5a2b" stroke-width="4" stroke-linejoin="round">
+    <path d="M260 350 L540 350 L510 500 L290 500 Z" fill="#d8b98a"/>
+    <path d="M260 350 L290 500 L340 430 Z" fill="#e8cda4"/>
+    <path d="M540 350 L510 500 L460 430 Z" fill="#e8cda4"/>
+  </g>
+  <!-- mochi -->
+  <g stroke="#6b4a35" stroke-width="4">
+    <circle cx="400" cy="330" r="125" fill="#f3e6ef"/>
+    <circle cx="400" cy="330" r="105" fill="#c98bae" opacity="0.35"/>
+    <circle cx="348" cy="295" r="24" fill="#f2b73d"/>
+    <circle cx="430" cy="282" r="22" fill="#f2b73d"/>
+    <circle cx="400" cy="355" r="26" fill="#ef5b6a"/>
+    <circle cx="455" cy="345" r="20" fill="#ef5b6a"/>
+    <circle cx="345" cy="365" r="18" fill="#7b4b8a"/>
+    <circle cx="410" cy="400" r="16" fill="#7b4b8a"/>
+    <circle cx="375" cy="250" r="12" fill="#4b7f5b"/>
+    <circle cx="440" cy="310" r="13" fill="#4b7f5b"/>
+    <path d="M300 380 q100 55 200 0" fill="none" stroke="#fff8ee" stroke-width="10"/>
+  </g>
+  <g fill="#fff8ee" opacity="0.8">
+    <circle cx="320" cy="270" r="5"/><circle cx="470" cy="270" r="5"/><circle cx="390" cy="230" r="4"/>
+  </g>
+</svg>

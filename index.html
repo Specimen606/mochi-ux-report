@@ -3,425 +3,159 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>流动麻糍店 · 用户体验优化项目</title>
-  <meta name="description" content="借鉴 AI 优化万州烤鱼案例的方法论，为流动麻糍店做用户体验优化：优缺点、顾客画像、服务蓝图、微改造与 ROI。" />
+  <title>流动麻糍店 · 漫画版体验优化报告</title>
+  <meta name="description" content="用多格风趣漫画诠释流动麻糍店的用户体验优化：产品、排队、卫生、包装与复购。" />
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="#hero">
-      <span class="brand-mark">麻</span>
-      <span class="brand-text">流动麻糍店 <b>UX 优化项目</b></span>
-    </a>
+    <a class="brand" href="#hero"><span class="brand-mark">麻</span><span class="brand-text">漫画版 <b>UX 报告</b></span></a>
     <nav class="nav" aria-label="章节导航">
-      <a href="#comic">短漫</a>
-      <a href="#method">方法</a>
-      <a href="#swot">优缺点</a>
-      <a href="#personas">顾客画像</a>
-      <a href="#journey">体验旅程</a>
-      <a href="#blueprint">服务蓝图</a>
-      <a href="#solution">优化方案</a>
-      <a href="#roadmap">落地计划</a>
-      <a href="#roi">ROI</a>
+      <a href="#comics">漫画</a>
+      <a href="#gallery">实物</a>
+      <a href="#appendix">结论</a>
     </nav>
     <button class="mode-btn" id="modeBtn" type="button" aria-pressed="false">演示模式</button>
   </header>
 
   <main>
     <!-- HERO -->
-    <section id="hero" class="section hero" data-section-title="项目概览">
+    <section id="hero" class="section hero" data-section-title="封面">
       <div class="hero-bg" aria-hidden="true"></div>
       <div class="container hero-inner">
         <div class="hero-copy">
-          <div class="eyebrow">用户体验优化项目 · 方法迁移版</div>
-          <h1>把路边的一口软糯<br />做成<span>愿意回头的体验</span></h1>
-          <p class="lead">
-            借鉴《用AI优化“万州烤鱼”用餐体验》的方法：现场照片 → AI 深度研究 → 服务蓝图“可见线” → 低成本微改造 → 峰终设计 → ROI 闭环。
-            本项目将该框架迁移到流动麻糍店，系统梳理其优缺点、顾客画像与可落地的优化方案。
-          </p>
+          <div class="eyebrow">用户体验优化项目 · 漫画版</div>
+          <h1>一块麻糍的<br /><span>可见线奇遇记</span></h1>
+          <p class="lead">不写长报告。六场小漫画，把流动麻糍店的香气、混乱、机智与回头率讲明白。</p>
           <div class="hero-actions">
-            <a class="btn primary" href="#solution">看优化方案</a>
-            <a class="btn ghost" href="#method">了解方法来源</a>
+            <a class="btn primary" href="#comics">开始看漫画</a>
+            <a class="btn ghost" href="#gallery">先看实物</a>
           </div>
-          <p class="hero-note">注：链接原文讲“万州烤鱼”，本文提取其方法论后迁移到麻糍店；麻糍店数据与画像为典型场景推演，落地前需实地验证。</p>
+          <p class="hero-note">方法来自《用AI优化“万州烤鱼”用餐体验》：体验曲线、可见线、微改造、峰终与 ROI。漫画对白为场景化演绎。</p>
         </div>
-        <div class="hero-stats" aria-label="关键数字">
-          <div class="stat"><strong>5+3</strong><span>项速赢微改造</span></div>
-          <div class="stat"><strong>4</strong><span>类核心顾客画像</span></div>
-          <div class="stat"><strong>≈¥800</strong><span>示例启动投入</span></div>
-          <div class="stat"><strong>≈6天</strong><span>示例回本周期</span></div>
+        <div class="cover-art">
+          <img src="photo-1.jpg" alt="料超足的麻糍特写" />
+          <div class="cover-sticker">料多到<br />需要两只手</div>
         </div>
       </div>
-      <div class="scroll-hint">向下滚动探索</div>
+      <div class="scroll-hint">向下翻漫画</div>
     </section>
 
-    <!-- COMIC -->
-    <section id="comic" class="section alt comic-section" data-section-title="短漫">
+    <!-- COMICS -->
+    <section id="comics" class="section comics-hub" data-section-title="漫画正文">
       <div class="container">
-        <div class="sec-head">
-          <div class="sec-index">漫</div>
-          <div>
-            <h2>短漫｜《一块麻糍的可见线》</h2>
-            <p class="sec-sub">四格小漫，顺着原文“起—承—转—结”的叙事，看流动麻糍店如何把香气峰值变成愿意回头的理由。</p>
-          </div>
+        <div class="hub-head">
+          <span>六格小剧场</span>
+          <h2>人物一开口，问题自己就浮出来了</h2>
         </div>
-        <div class="comic-strip">
-          <article class="comic-panel">
-            <img src="comic-1.jpg" alt="校园后门麻糍车前，摊主现捣麻糍，学生围拢等待" />
-            <div class="bubble">现捣才糯！给您看这拉丝——</div>
-            <div class="panel-cap"><span>第一格 · 起</span><p>放学高峰，香气把人拢过来。天然峰值 5.0。</p></div>
-          </article>
-          <article class="comic-panel">
-            <img src="comic-2.jpg" alt="排队混乱、糖粉沾手、垃圾外露的痛点场景" />
-            <div class="bubble right">好看是好看……就是有点狼狈。</div>
-            <div class="panel-cap"><span>第二格 · 承</span><p>糖粉沾手、队列无序、垃圾露出，体验从峰值快速下坠。</p></div>
-          </article>
-          <article class="comic-panel">
-            <img src="comic-3.svg" alt="摊主立起价格牌，摆好带盖桶、湿巾与排队地贴" />
-            <div class="bubble">三块牌 + 卫生三件套，可见线立起来！</div>
-            <div class="panel-cap"><span>第三格 · 转</span><p>把后台秩序翻译成前台信号：信息、卫生、动线一次补齐。</p></div>
-          </article>
-          <article class="comic-panel">
-            <img src="comic-4.svg" alt="顾客接过湿巾拍照分享，摊主笑着告别" />
-            <div class="bubble right">明天出炉，群里喊你～</div>
-            <div class="comic-badge">≈¥800 投入 · ≈6 天回本</div>
-            <div class="panel-cap"><span>第四格 · 结</span><p>收尾湿巾与社群钩子，让一次路边购买变成下次再来。</p></div>
-          </article>
-        </div>
-      </div>
-    </section>
 
-    <!-- METHOD -->
-    <section id="method" class="section" data-section-title="方法来源">
-      <div class="container">
-        <div class="sec-head">
-          <div class="sec-index">01</div>
-          <div>
-            <h2>方法从哪来：一篇 AI 咨询漫画的启发</h2>
-            <p class="sec-sub">原文用照片做民族志编码，再用 AI 生成报告与漫画，核心是把“看不见的后台”翻译成“看得见的前台”。</p>
+        <!-- EP 1 -->
+        <article class="comic-chapter" id="ep1">
+          <div class="chapter-head"><span class="ep">EP.01</span><h3>这真是麻糍？</h3><p>产品力：第一眼就让人闭嘴。</p></div>
+          <div class="comic-row">
+            <figure class="frame"><img src="photo-1.jpg" alt="麻糍特写" /><figcaption class="talk left"><b>顾客甲</b>这叫麻糍？我以为是个甜品自助。</figcaption></figure>
+            <figure class="frame"><img src="comic-1.jpg" alt="现捣麻糍" /><figcaption class="talk"><b>摊主</b>你先别说话，张嘴。</figcaption></figure>
+            <figure class="frame"><img src="photo-3.svg" alt="手持麻糍" /><figcaption class="talk right"><b>顾客甲</b>……好吧，我收回刚才那句。</figcaption></figure>
           </div>
-        </div>
-        <div class="source-card">
-          <div class="source-meta">
-            <span class="tag">方法来源</span>
-            <h3>《用AI优化“万州烤鱼”用餐体验》</h3>
-            <p>公众号“刘老和同学们的心花开” · 2026-12-02 · 现场照片 + Gemini Deep Research + 漫画脚本 + 漫画版咨询报告</p>
+        </article>
+
+        <!-- EP 2 -->
+        <article class="comic-chapter alt-chapter" id="ep2">
+          <div class="chapter-head"><span class="ep">EP.02</span><h3>选择困难症发作</h3><p>信息设计：口味再多，也要让人一秒决定。</p></div>
+          <div class="comic-row">
+            <figure class="frame"><img src="photo-2.jpg" alt="摊位展示台" /><figcaption class="talk left"><b>顾客乙</b>我要那个……不，那个绿的。</figcaption></figure>
+            <figure class="frame"><img src="comic-3.svg" alt="排队与价格牌" /><figcaption class="talk"><b>朋友</b>你像在选高考志愿。</figcaption></figure>
+            <figure class="frame"><img src="comic-1.jpg" alt="摊主递麻糍" /><figcaption class="talk right"><b>摊主</b>闭眼指，不好吃算我的。</figcaption></figure>
           </div>
-          <div class="pipeline" aria-label="方法流程">
-            <div class="pipe-step"><span>1</span><b>现场拍摄</b><small>P1–P9 视觉编码</small></div>
-            <div class="pipe-arrow">→</div>
-            <div class="pipe-step"><span>2</span><b>AI 深研</b><small>体验曲线与归因</small></div>
-            <div class="pipe-arrow">→</div>
-            <div class="pipe-step"><span>3</span><b>服务蓝图</b><small>重建可见线</small></div>
-            <div class="pipe-arrow">→</div>
-            <div class="pipe-step"><span>4</span><b>微改造</b><small>低成本速赢</small></div>
-            <div class="pipe-arrow">→</div>
-            <div class="pipe-step"><span>5</span><b>峰终设计</b><small>尾包与口碑</small></div>
-            <div class="pipe-arrow">→</div>
-            <div class="pipe-step"><span>6</span><b>ROI 闭环</b><small>投入产出复盘</small></div>
+        </article>
+
+        <!-- EP 3 -->
+        <article class="comic-chapter" id="ep3">
+          <div class="chapter-head"><span class="ep">EP.03</span><h3>手套悬疑案</h3><p>卫生可见线：戴了，也要让人看见。</p></div>
+          <div class="comic-row">
+            <figure class="frame"><img src="comic-2.jpg" alt="制作台场景" /><figcaption class="talk left"><b>顾客丙</b>老板，你戴手套了吗？我眼神不好。</figcaption></figure>
+            <figure class="frame"><img src="photo-2.jpg" alt="摊主戴手套制作" /><figcaption class="talk"><b>摊主</b>戴了，透明款，主打一个低调。</figcaption></figure>
+            <figure class="frame"><img src="comic-3.svg" alt="整洁的摊位" /><figcaption class="talk right"><b>顾客丙</b>行，那我安心炫。</figcaption></figure>
           </div>
-        </div>
-        <div class="quote">
-          <span class="quote-mark">“</span>
-          <p>低价小店缺的不是诚意，而是用低成本、免人力的物理设计，把“可见线”重新立起来。</p>
-        </div>
+        </article>
+
+        <!-- EP 4 -->
+        <article class="comic-chapter alt" id="ep4">
+          <div class="chapter-head"><span class="ep">EP.04</span><h3>糖粉刺客</h3><p>峰终设计：终值比峰值更决定回忆。</p></div>
+          <div class="comic-row">
+            <figure class="frame"><img src="comic-2.jpg" alt="糖粉沾手场景" /><figcaption class="talk left"><b>顾客丁</b>这糖粉是冲我白衣服来的吧？</figcaption></figure>
+            <figure class="frame"><img src="comic-4.svg" alt="递湿巾" /><figcaption class="talk"><b>摊主</b>这是见面礼，湿巾是售后。</figcaption></figure>
+            <figure class="frame"><img src="photo-3.svg" alt="吃麻糍" /><figcaption class="talk right"><b>顾客丁</b>售后比产品还贴心，离谱。</figcaption></figure>
+          </div>
+        </article>
+
+        <!-- EP 5 -->
+        <article class="comic-chapter" id="ep5">
+          <div class="chapter-head"><span class="ep">EP.05</span><h3>排队哲学</h3><p>秩序可见：等待牌比鸡汤管用。</p></div>
+          <div class="comic-row">
+            <figure class="frame"><img src="comic-3.svg" alt="排队" /><figcaption class="talk left"><b>顾客戊</b>这队排得像人生，看不到头。</figcaption></figure>
+            <figure class="frame"><img src="comic-3.svg" alt="等待牌" /><figcaption class="talk"><b>摊主</b>别急，前面那位也在悟。</figcaption></figure>
+            <figure class="frame"><img src="photo-2.jpg" alt="有序制作" /><figcaption class="talk right"><b>顾客戊</b>悟了，等待牌比鸡汤有用。</figcaption></figure>
+          </div>
+        </article>
+
+        <!-- EP 6 -->
+        <article class="comic-chapter" id="ep6">
+          <div class="chapter-head"><span class="ep">EP.06</span><h3>回头钩子</h3><p>峰终 + 复购：最后一句才是记忆点。</p></div>
+          <div class="comic-row">
+            <figure class="frame"><img src="comic-4.svg" alt="顾客拍照" /><figcaption class="talk left"><b>顾客甲</b>发朋友圈能骗几个赞？</figcaption></figure>
+            <figure class="frame"><img src="photo-3.svg" alt="手持麻糍" /><figcaption class="talk"><b>摊主</b>够你明天再来一趟。</figcaption></figure>
+            <figure class="frame"><img src="comic-4.svg" alt="顾客笑着离开" /><figcaption class="talk right"><b>顾客甲</b>那你明早别卖完。</figcaption></figure>
+          </div>
+        </article>
       </div>
     </section>
 
-    <!-- SWOT -->
-    <section id="swot" class="section alt" data-section-title="优缺点">
+    <!-- GALLERY -->
+    <section id="gallery" class="section gallery" data-section-title="实物证据">
       <div class="container">
-        <div class="sec-head">
-          <div class="sec-index">02</div>
-          <div>
-            <h2>流动麻糍店的优缺点</h2>
-            <p class="sec-sub">优势要放大，短板要归因到“可见线失守”，而不是简单归咎于老板不努力。</p>
-          </div>
-        </div>
-        <div class="swot-grid">
-          <div class="swot-col pros">
-            <h3><span class="dot green"></span>优势 · 要放大的资产</h3>
-            <ul>
-              <li><b>现做香气与手作感</b><span>捣制动作、热气与糯米香，是天然峰值时刻</span></li>
-              <li><b>低客单、高频冲动</b><span>决策成本低，路过即可买，适合学生与通勤族</span></li>
-              <li><b>流动灵活、租金低</b><span>可追人流：学校、地铁口、夜市、社区广场</span></li>
-              <li><b>口味可定制</b><span>甜度、馅料、撒粉、份量组合出专属感</span></li>
-              <li><b>摊主直接互动</b><span>熟人招呼、记住口味，人情味难以复制</span></li>
-              <li><b>自带社交货币</b><span>软糯拉丝、现捣画面容易拍成短视频</span></li>
-            </ul>
-          </div>
-          <div class="swot-col cons">
-            <h3><span class="dot red"></span>短板 · 要修的漏点</h3>
-            <ul>
-              <li><b>可见线失守</b><span>原料、糖粉、垃圾、找零全暴露，信任折损</span></li>
-              <li><b>无座无遮蔽</b><span>日晒雨淋冬冷，站着吃、边走掉渣，体面感低</span></li>
-              <li><b>排队无序</b><span>队列不明、等待无预期，高峰焦躁代替期待</span></li>
-              <li><b>后台缺位</b><span>无补货、清洁、包装 SOP，忙起来就乱</span></li>
-              <li><b>包装与垃圾</b><span>糖粉沾手、无湿巾无近桶，吃完狼狈</span></li>
-              <li><b>信息与支付</b><span>价格牌小、口味不清、支付单一导致丢单</span></li>
-              <li><b>合规风险</b><span>证照、健康证、过敏提示不清，监管与信任双风险</span></li>
-              <li><b>复购机制弱</b><span>无集章、无社群、无下次理由，吃完即忘</span></li>
-            </ul>
-          </div>
+        <div class="hub-head"><span>实物证据</span><h2>漫画可以夸张，料多是真事</h2></div>
+        <div class="gallery-grid">
+          <figure><img src="photo-1.jpg" alt="麻糍特写" /><figcaption>01 · 料多到需要两只手</figcaption></figure>
+          <figure><img src="photo-2.jpg" alt="摊位制作台" /><figcaption>02 · 口味多到像选高考志愿</figcaption></figure>
+          <figure><img src="photo-3.svg" alt="街头手持麻糍" /><figcaption>03 · 边走边吃，体面靠包装</figcaption></figure>
         </div>
       </div>
     </section>
 
-    <!-- PERSONAS -->
-    <section id="personas" class="section" data-section-title="顾客画像">
+    <!-- APPENDIX -->
+    <section id="appendix" class="section appendix" data-section-title="结论抽屉">
       <div class="container">
-        <div class="sec-head">
-          <div class="sec-index">03</div>
-          <div>
-            <h2>四类核心顾客画像</h2>
-            <p class="sec-sub">不同人买同一份麻糍，敏感点完全不同：有人要快，有人要净，有人要放心，有人要熟。</p>
+        <div class="hub-head"><span>结论抽屉</span><h2>笑完之后，三句话收好</h2></div>
+        <div class="takeaway-grid">
+          <div class="takeaway"><b>优点</b><p>现做香气 + 料足出片 + 低客单 + 流动灵活。</p></div>
+          <div class="takeaway"><b>缺点</b><p>可见线失守：卫生、排队、包装、等待信息全靠猜。</p></div>
+          <div class="takeaway"><b>画像</b><p>学生要快和出片，白领要干净便捷，宝妈要放心少糖，街坊要熟脸热乎。</p></div>
+          <div class="takeaway"><b>改造</b><p>三块牌 + 卫生三件套 + 带盖桶湿巾 + 排队线 + 收尾湿巾/社群。</p></div>
+        </div>
+        <details class="drawer">
+          <summary>展开：完整清单与 ROI（文字版）</summary>
+          <div class="drawer-body">
+            <p><b>微改造清单：</b>价格/糖度/等待牌；手套口罩与清洁打卡；带盖脚踏桶与湿巾；排队箭头与点取分离；防油袋封口贴；现捣话术与收尾湿巾；集章卡与出炉群。</p>
+            <p><b> ROI 示例：</b>客单 ¥12、毛利 60%、日均多卖 20 份 → 日增毛利 ¥144；一次性投入约 ¥800，约 6 天回本（需按实际客流与季节修正）。</p>
+            <p><b>指标：</b>等待时长、卫生信任、峰终情绪、NPS、复购率、分享率；出餐速度、损耗率、清台耗时、可见线杂乱点。</p>
           </div>
-        </div>
-        <div class="persona-grid">
-          <article class="persona-card" style="--pc:#c8553d">
-            <div class="persona-top"><div class="avatar">陈</div><div><h3>小陈 · 学生 / 打卡青年</h3><p>18–22 岁 · 预算 ¥10–18</p></div></div>
-            <p class="persona-scene">放学、晚自习后、逛夜市，和同学一起买，边走边吃。</p>
-            <div class="persona-tags"><span>便宜好吃</span><span>出片</span><span>排队短</span></div>
-            <dl><dt>敏感点</dt><dd>糖粉沾手、包装漏粉、等太久、没拍照点</dd><dt>设计启示</dt><dd>快取通道、现捣表演、限定贴纸</dd></dl>
-          </article>
-          <article class="persona-card" style="--pc:#3f7d8c">
-            <div class="persona-top"><div class="avatar">林</div><div><h3>林姐 · 写字楼白领</h3><p>25–35 岁 · 预算 ¥15–25</p></div></div>
-            <p class="persona-scene">下午茶、下班路过地铁口，买回工位或车上吃。</p>
-            <div class="persona-tags"><span>干净</span><span>便捷</span><span>不耽误时间</span></div>
-            <dl><dt>敏感点</dt><dd>密封性、湿巾纸巾、等待时长、能否预点单</dd><dt>设计启示</dt><dd>预点单码、封口严实、小份、附湿巾</dd></dl>
-          </article>
-          <article class="persona-card" style="--pc:#6b8e4e">
-            <div class="persona-top"><div class="avatar">王</div><div><h3>王妈妈 · 亲子家庭</h3><p>30–45 岁 · 预算 ¥20–40</p></div></div>
-            <p class="persona-scene">周末带娃逛公园或夜市，孩子看到就想吃。</p>
-            <div class="persona-tags"><span>食材放心</span><span>少糖</span><span>有垃圾桶</span></div>
-            <dl><dt>敏感点</dt><dd>配料不清、糖分高、撒粉弄脏、无处坐</dd><dt>设计启示</dt><dd>糖度透明牌、儿童少粉份、湿巾小凳</dd></dl>
-          </article>
-          <article class="persona-card" style="--pc:#a9763f">
-            <div class="persona-top"><div class="avatar">刘</div><div><h3>刘叔 · 社区银发</h3><p>55–70 岁 · 预算 ¥8–15</p></div></div>
-            <p class="persona-scene">散步路过，怀旧口味，认熟摊主，愿意聊两句。</p>
-            <div class="persona-tags"><span>热乎</span><span>熟人脸</span><span>支付别麻烦</span></div>
-            <dl><dt>敏感点</dt><dd>只扫码不收现金、报价听不清、站着吃累</dd><dt>设计启示</dt><dd>双支付、大字号价格牌、小凳、主动招呼</dd></dl>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- JOURNEY -->
-    <section id="journey" class="section alt" data-section-title="体验旅程">
-      <div class="container">
-        <div class="sec-head">
-          <div class="sec-index">04</div>
-          <div>
-            <h2>体验曲线：从香气峰值到尴尬终值</h2>
-            <p class="sec-sub">和烤鱼案例一样，麻糍店的体验也是“倒 N 型”：现捣时冲上 5.0，交付后迅速下坠。</p>
-          </div>
-        </div>
-        <div class="journey-card">
-          <svg class="journey-chart" viewBox="0 0 900 300" role="img" aria-label="体验曲线图">
-            <defs>
-              <linearGradient id="areaFill" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#c8553d" stop-opacity="0.28" />
-                <stop offset="100%" stop-color="#c8553d" stop-opacity="0" />
-              </linearGradient>
-            </defs>
-            <line x1="60" y1="40" x2="860" y2="40" class="grid" />
-            <line x1="60" y1="110" x2="860" y2="110" class="grid" />
-            <line x1="60" y1="180" x2="860" y2="180" class="grid" />
-            <line x1="60" y1="250" x2="860" y2="250" class="axis" />
-            <text x="20" y="46" class="axis-label">5</text>
-            <text x="20" y="116" class="axis-label">4</text>
-            <text x="20" y="186" class="axis-label">3</text>
-            <text x="20" y="256" class="axis-label">2</text>
-            <path d="M100,150 C160,150 190,140 260,138 C330,136 360,55 450,42 C540,30 570,160 640,166 C710,172 760,190 840,196 L840,250 L100,250 Z" fill="url(#areaFill)" />
-            <polyline points="100,150 260,138 450,42 640,166 840,196" class="curve" />
-            <circle cx="100" cy="150" r="6" class="pt" /><circle cx="260" cy="138" r="6" class="pt" />
-            <circle cx="450" cy="42" r="9" class="pt peak" /><circle cx="640" cy="166" r="6" class="pt" />
-            <circle cx="840" cy="196" r="6" class="pt low" />
-            <text x="450" y="26" class="pt-label peak-label">峰值 5.0 · 现捣制作</text>
-            <text x="640" y="188" class="pt-label">交付食用 2.2</text>
-            <text x="840" y="218" class="pt-label" text-anchor="end">离场复购 1.8</text>
-            <text x="100" y="278" class="stage-label" text-anchor="middle">路过发现</text>
-            <text x="260" y="278" class="stage-label" text-anchor="middle">排队点单</text>
-            <text x="450" y="278" class="stage-label" text-anchor="middle">现捣制作</text>
-            <text x="640" y="278" class="stage-label" text-anchor="middle">交付食用</text>
-            <text x="840" y="278" class="stage-label" text-anchor="middle">离场复购</text>
-          </svg>
-          <div class="journey-notes">
-            <div><b>峰值</b><span>香气、捣打动作、拉丝瞬间，是最强记忆点</span></div>
-            <div><b>下坠</b><span>糖粉沾手、无湿巾、垃圾无处投、没座位</span></div>
-            <div><b>终值</b><span>吃完即走，没有收尾小物与下次理由</span></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- BLUEPRINT -->
-    <section id="blueprint" class="section" data-section-title="服务蓝图">
-      <div class="container">
-        <div class="sec-head">
-          <div class="sec-index">05</div>
-          <div>
-            <h2>服务蓝图：可见线与三大结构缺口</h2>
-            <p class="sec-sub">顾客看到的是乱象，真正的根因在顾客看不见的后台：设施、SOP 与动线。</p>
-          </div>
-        </div>
-        <div class="blueprint">
-          <div class="zone front">
-            <div class="zone-label">前台 · 顾客看得见</div>
-            <div class="zone-items">
-              <span>招牌与价格牌</span><span>原料与制作台</span><span>排队人群</span><span>糖粉与垃圾</span><span>付款码</span><span>包装</span>
-            </div>
-          </div>
-          <div class="visibility-line"><span>可见线 · Line of Visibility</span></div>
-          <div class="zone back">
-            <div class="zone-label">后台 · 顾客看不见却决定前台</div>
-            <div class="gap-grid">
-              <div class="gap"><b>01</b><h4>设施缺位</h4><p>无价格/等待牌、无带盖桶、无湿巾、无遮挡与小凳</p></div>
-              <div class="gap"><b>02</b><h4>容器与 SOP 缺位</h4><p>无手套更换、无 30 秒清台、无封口贴、无糖度提示</p></div>
-              <div class="gap"><b>03</b><h4>动线缺位</h4><p>排队区与制作区重叠，清洁工具进入顾客视线</p></div>
-            </div>
-          </div>
-        </div>
-        <div class="insight">
-          <span>核心洞察</span>
-          <p>顾客不是不讲究，而是用“看得见的秩序”判断“看不见的安全”。重建可见线，就是把后台秩序翻译成前台信号。</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- SOLUTION -->
-    <section id="solution" class="section alt" data-section-title="优化方案">
-      <div class="container">
-        <div class="sec-head">
-          <div class="sec-index">06</div>
-          <div>
-            <h2>5+3 项速赢：低成本，当天可启动</h2>
-            <p class="sec-sub">不动硬装、不增人手。先重建可见线，再补峰终与复购钩子。</p>
-          </div>
-        </div>
-        <div class="solution-group">
-          <h3 class="group-title"><span class="badge">5 项</span>速赢微改造 · 重建可见线</h3>
-          <div class="solution-grid">
-            <article><div class="sol-no">01</div><h4>信息可见牌</h4><p>价格、口味糖度、预计等待“X 分钟”三块牌，先过塑也行。</p><span class="sol-tag">解决：不透明 / 等待焦虑</span></article>
-            <article><div class="sol-no">02</div><h4>卫生可见三件套</h4><p>透明防尘罩 + 手套口罩 + 台面清洁打卡表，原料分装贴标签。</p><span class="sol-tag">解决：信任折损</span></article>
-            <article><div class="sol-no">03</div><h4>带盖桶与湿巾</h4><p>脚踏垃圾桶放在可见边缘，取餐口附湿巾与小纸巾。</p><span class="sol-tag">解决：沾手 / 垃圾外溢</span></article>
-            <article><div class="sol-no">04</div><h4>队列与动线</h4><p>地贴排队箭头、一米线；点单与取餐分离；高峰预点单小纸条。</p><span class="sol-tag">解决：高峰拥堵</span></article>
-            <article><div class="sol-no">05</div><h4>包装体面化</h4><p>防油纸袋 + 封口贴 + “小心糖粉”提示，可选少粉/去粉。</p><span class="sol-tag">解决：漏粉 / 不便携带</span></article>
-          </div>
-        </div>
-        <div class="solution-group">
-          <h3 class="group-title"><span class="badge accent">3 项</span>峰终与复购 · 制造正向终值</h3>
-          <div class="solution-grid three">
-            <article><div class="sol-no">06</div><h4>现捣表演峰值</h4><p>固定话术“现捣才糯，给您看这拉丝”，允许拍 3 秒短视频。</p></article>
-            <article><div class="sol-no">07</div><h4>收尾小物</h4><p>餐末递去甜湿巾或小杯热茶，呼应原文“餐末去味热茶包”。</p></article>
-            <article><div class="sol-no">08</div><h4>社交与复购钩子</h4><p>集章卡买 5 送 1、今日限定贴纸、微信群出炉提醒、打卡角。</p></article>
-          </div>
-        </div>
-        <div class="sop-strip">
-          <b>后台 SOP</b>
-          <span>每 2 小时补货 · 每单 30 秒清台 · 垃圾三分 · 收摊检查表 · 证照与过敏提示上墙</span>
-        </div>
-      </div>
-    </section>
-
-    <!-- ROADMAP -->
-    <section id="roadmap" class="section" data-section-title="落地计划">
-      <div class="container">
-        <div class="sec-head">
-          <div class="sec-index">07</div>
-          <div>
-            <h2>四周闭环 + 明日三件事</h2>
-            <p class="sec-sub">从诊断到速赢、试点、复盘，用小步快跑代替一次性大改造。</p>
-          </div>
-        </div>
-        <div class="timeline">
-          <div class="tl-item"><div class="tl-week">W1</div><h4>诊断</h4><p>连续 3 天分时段拍 P1–P9，短访 5–8 位顾客与摊主，画体验曲线与服务蓝图。</p></div>
-          <div class="tl-item"><div class="tl-week">W2</div><h4>速赢</h4><p>上线信息牌、卫生三件套、垃圾桶湿巾、队列地贴与包装升级。</p></div>
-          <div class="tl-item"><div class="tl-week">W3</div><h4>试点</h4><p>试推现捣话术 + 收尾湿巾/小茶 + 集章卡，A/B 对比两三天。</p></div>
-          <div class="tl-item"><div class="tl-week">W4</div><h4>复盘</h4><p>对比 CX/EX 指标，调整话术、价格牌与备货量，输出下一轮迭代。</p></div>
-        </div>
-        <div class="actions">
-          <h3>明天就能拍板启动的 3 件小事</h3>
-          <ol>
-            <li><b>做三块牌</b><span>价格牌 + 糖度牌 + 预计等待牌，A4 过塑即可</span></li>
-            <li><b>配卫生三件套</b><span>手套口罩、带盖脚踏桶、湿巾纸巾，放在取餐口可见处</span></li>
-            <li><b>试一个峰终动作</b><span>捣制话术 + 交付时递去甜湿巾，连做 1 周并回访</span></li>
-          </ol>
-        </div>
-      </div>
-    </section>
-
-    <!-- ROI -->
-    <section id="roi" class="section alt" data-section-title="ROI 与指标">
-      <div class="container">
-        <div class="sec-head">
-          <div class="sec-index">08</div>
-          <div>
-            <h2>投入产出与评估指标</h2>
-            <p class="sec-sub">示例测算：客单 ¥12、毛利 60%、日均多卖 20 份，约 6 天回本；实际需按客流与季节修正。</p>
-          </div>
-        </div>
-        <div class="roi-grid">
-          <div class="budget-card">
-            <h3>一次性投入示例</h3>
-            <table>
-              <tbody>
-                <tr><td>价格 / 糖度 / 等待牌</td><td>¥80</td></tr>
-                <tr><td>排队地贴与箭头</td><td>¥50</td></tr>
-                <tr><td>带盖脚踏垃圾桶</td><td>¥120</td></tr>
-                <tr><td>分装盒 / 收纳箱</td><td>¥100</td></tr>
-                <tr><td>手套口罩 / 湿巾 / 纸巾</td><td>¥150</td></tr>
-                <tr><td>封口贴 / 贴纸 / 集章卡</td><td>¥100</td></tr>
-                <tr><td>折叠小凳 / 简易遮阳棚</td><td>¥200</td></tr>
-                <tr class="total"><td>合计</td><td>≈¥800</td></tr>
-              </tbody>
-            </table>
-            <p class="budget-note">月度耗材约 ¥300–500。高校场景需剔除寒暑假。</p>
-          </div>
-          <div class="calc-card">
-            <h3>回本测算</h3>
-            <div class="calc-row"><span>客单价</span><b>¥12</b></div>
-            <div class="calc-row"><span>毛利率</span><b>60%</b></div>
-            <div class="calc-row"><span>单份毛利</span><b>¥7.2</b></div>
-            <div class="calc-row"><span>日均增量</span><b>+20 份</b></div>
-            <div class="calc-row"><span>日增毛利</span><b>¥144</b></div>
-            <div class="calc-result"><span>一次性投入回本</span><strong>≈6 天</strong></div>
-            <p class="calc-note">原文烤鱼案例为“日均多翻 1 桌、约 17 天回本”，本例按小摊模型换算。</p>
-          </div>
-        </div>
-        <div class="kpi-grid">
-          <div class="kpi"><h4>顾客体验 CX</h4><p>等待时长、卫生信任评分、峰终情绪、NPS、复购率、分享率、投诉率</p></div>
-          <div class="kpi"><h4>运营体验 EX</h4><p>出餐速度、日均销量、客单价、损耗率、补货次数、清台与收摊耗时</p></div>
-          <div class="kpi"><h4>可见线指标</h4><p>视线内杂乱点降至 0–1 项；价格/糖度/等待信息可见率 100%</p></div>
-        </div>
+        </details>
       </div>
     </section>
 
     <!-- CLOSING -->
-    <section class="section closing" data-section-title="结语">
+    <section class="section closing" data-section-title="封底">
       <div class="container closing-inner">
-        <div class="eyebrow">结语</div>
-        <h2>最珍贵的不是“便宜”，<br />而是“现做的温度”。</h2>
-        <p>用可见线方法把后台秩序翻译成前台信号，把峰值做足、把终值做暖，就能让每一次路边购买，变成一次愿意回头、愿意分享的好记忆。</p>
-        <div class="comic-script">
-          <h3>汇报漫画分镜建议</h3>
-          <div class="script-row">
-            <span>1 起</span><span>2 承</span><span>3 深挖</span><span>4 转</span><span>5 高光</span><span>6 结</span>
-          </div>
-          <p>香气峰值 → 倒 N 下坠 → 服务蓝图三缺位 → 5 项微改造 → 峰终与口碑 → 回本与明日三件事</p>
-        </div>
+        <div class="eyebrow">封底</div>
+        <h2>把后台秩序，<br />翻译成前台笑话。</h2>
+        <p>顾客记住的不是“流程优化”，而是老板那句“够你明天再来一趟”。</p>
       </div>
     </section>
   </main>
 
-  <footer class="footer">
-    <div class="container">
-      <span>方法来源：《用AI优化“万州烤鱼”用餐体验》 · 刘老和同学们的心花开 · 2026-12-02</span>
-      <span>麻糍店场景为方法迁移与典型推演，落地前请实地验证。</span>
-    </div>
-  </footer>
-
+  <footer class="footer"><div class="container">方法来源：《用AI优化“万州烤鱼”用餐体验》 · 漫画对白为场景化演绎 · 图片为 AI 生成的同场景插画</div></footer>
   <div class="mode-hint" id="modeHint">按 ← → 翻页 · 按 Esc 退出演示模式</div>
 </body>
 </html>

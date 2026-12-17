@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>流动麻糍店 · 漫画版体验优化报告</title>
-  <meta name="description" content="用多格风趣漫画诠释流动麻糍店的用户体验优化：产品、排队、卫生、包装与复购。" />
+  <meta name="description" content="用多格风趣漫画诠释流动麻糍店的用户体验优化：产品、排队、卫生、包装与复购，配数据图表。" />
   <link rel="stylesheet" href="styles.css" />
   <script src="script.js" defer></script>
 </head>
@@ -46,67 +46,68 @@
     <section id="comics" class="section comics-hub" data-section-title="漫画正文">
       <div class="container">
         <div class="hub-head">
-          <span>六格小剧场</span>
+          <span>六格小剧场 · 可互动</span>
           <h2>人物一开口，问题自己就浮出来了</h2>
+          <p class="hub-tip">点一下对白气泡，解锁人物内心戏；点“连播对白”看整集自动演。</p>
         </div>
 
         <!-- EP 1 -->
         <article class="comic-chapter" id="ep1">
-          <div class="chapter-head"><span class="ep">EP.01</span><h3>这真是麻糍？</h3><p>产品力：第一眼就让人闭嘴。</p></div>
+          <div class="chapter-head"><span class="ep">EP.01</span><h3>这真是麻糍？</h3><p>产品力：第一眼就让人闭嘴。</p><button class="play-dlg" type="button">▶ 连播对白</button></div>
           <div class="comic-row">
-            <figure class="frame"><img src="art-1.jpg" alt="麻糍特写" /><figcaption class="talk left"><b>顾客甲</b>这叫麻糍？我以为是个甜品自助。</figcaption></figure>
-            <figure class="frame"><img src="art-1.jpg" alt="现捣麻糍" /><figcaption class="talk"><b>摊主</b>你先别说话，张嘴。</figcaption></figure>
-            <figure class="frame"><img src="art-3.jpg" alt="手持麻糍" /><figcaption class="talk right"><b>顾客甲</b>……好吧，我收回刚才那句。</figcaption></figure>
+            <figure class="frame"><img src="art-1.jpg" alt="麻糍特写" /><figcaption class="talk left" role="button" tabindex="0" aria-expanded="false"><b>顾客甲</b>这叫麻糍？我以为是个甜品自助。<span class="aside">内心戏：这体积，按斤算我得破产。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
+            <figure class="frame"><img src="art-1.jpg" alt="现捣麻糍" /><figcaption class="talk" role="button" tabindex="0" aria-expanded="false"><b>摊主</b>你先别说话，张嘴。<span class="aside">内心戏：又一位即将被真香定律制裁的。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
+            <figure class="frame"><img src="art-3.jpg" alt="手持麻糍" /><figcaption class="talk right" role="button" tabindex="0" aria-expanded="false"><b>顾客甲</b>……好吧，我收回刚才那句。<span class="aside">内心戏：收回得毫无原则，但真的好吃。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
           </div>
         </article>
 
         <!-- EP 2 -->
         <article class="comic-chapter alt-chapter" id="ep2">
-          <div class="chapter-head"><span class="ep">EP.02</span><h3>选择困难症发作</h3><p>信息设计：口味再多，也要让人一秒决定。</p></div>
+          <div class="chapter-head"><span class="ep">EP.02</span><h3>选择困难症发作</h3><p>信息设计：口味再多，也要让人一秒决定。</p><button class="play-dlg" type="button">▶ 连播对白</button></div>
           <div class="comic-row">
-            <figure class="frame"><img src="art-2.jpg" alt="摊位展示台" /><figcaption class="talk left"><b>顾客乙</b>我要那个……不，那个绿的。</figcaption></figure>
-            <figure class="frame"><img src="art-1.jpg" alt="排队与价格牌" /><figcaption class="talk"><b>朋友</b>你像在选高考志愿。</figcaption></figure>
-            <figure class="frame"><img src="art-1.jpg" alt="摊主递麻糍" /><figcaption class="talk right"><b>摊主</b>闭眼指，不好吃算我的。</figcaption></figure>
+            <figure class="frame"><img src="art-2.jpg" alt="摊位展示台" /><figcaption class="talk left" role="button" tabindex="0" aria-expanded="false"><b>顾客乙</b>我要那个……不，那个绿的。<span class="aside">内心戏：选择性困难，从一只麻糍开始。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
+            <figure class="frame"><img src="art-1.jpg" alt="排队与价格牌" /><figcaption class="talk" role="button" tabindex="0" aria-expanded="false"><b>朋友</b>你像在选高考志愿。<span class="aside">内心戏：再选下去，摊主要收咨询费了。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
+            <figure class="frame"><img src="art-1.jpg" alt="摊主递麻糍" /><figcaption class="talk right" role="button" tabindex="0" aria-expanded="false"><b>摊主</b>闭眼指，不好吃算我的。<span class="aside">内心戏：这招百试百灵，玄学即效率。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
           </div>
         </article>
 
         <!-- EP 3 -->
         <article class="comic-chapter" id="ep3">
-          <div class="chapter-head"><span class="ep">EP.03</span><h3>手套悬疑案</h3><p>卫生可见线：戴了，也要让人看见。</p></div>
+          <div class="chapter-head"><span class="ep">EP.03</span><h3>手套悬疑案</h3><p>卫生可见线：戴了，也要让人看见。</p><button class="play-dlg" type="button">▶ 连播对白</button></div>
           <div class="comic-row">
-            <figure class="frame"><img src="art-2.jpg" alt="制作台场景" /><figcaption class="talk left"><b>顾客丙</b>老板，你戴手套了吗？我眼神不好。</figcaption></figure>
-            <figure class="frame"><img src="art-2.jpg" alt="摊主戴手套制作" /><figcaption class="talk"><b>摊主</b>戴了，透明款，主打一个低调。</figcaption></figure>
-            <figure class="frame"><img src="art-1.jpg" alt="整洁的摊位" /><figcaption class="talk right"><b>顾客丙</b>行，那我安心炫。</figcaption></figure>
+            <figure class="frame"><img src="art-2.jpg" alt="制作台场景" /><figcaption class="talk left" role="button" tabindex="0" aria-expanded="false"><b>顾客丙</b>老板，你戴手套了吗？我眼神不好。<span class="aside">内心戏：我不是质疑，我是给个表现机会。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
+            <figure class="frame"><img src="art-2.jpg" alt="摊主戴手套制作" /><figcaption class="talk" role="button" tabindex="0" aria-expanded="false"><b>摊主</b>戴了，透明款，主打一个低调。<span class="aside">内心戏：低调到顾客看不见，等于没戴。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
+            <figure class="frame"><img src="art-1.jpg" alt="整洁的摊位" /><figcaption class="talk right" role="button" tabindex="0" aria-expanded="false"><b>顾客丙</b>行，那我安心炫。<span class="aside">内心戏：其实我没看清，但被说服了。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
           </div>
         </article>
 
         <!-- EP 4 -->
-        <article class="comic-chapter alt" id="ep4">
-          <div class="chapter-head"><span class="ep">EP.04</span><h3>糖粉刺客</h3><p>峰终设计：终值比峰值更决定回忆。</p></div>
+        <article class="comic-chapter alt-chapter" id="ep4">
+          <div class="chapter-head"><span class="ep">EP.04</span><h3>糖粉刺客</h3><p>峰终设计：终值比峰值更决定回忆。</p><button class="play-dlg" type="button">▶ 连播对白</button></div>
           <div class="comic-row">
-            <figure class="frame"><img src="art-2.jpg" alt="糖粉沾手场景" /><figcaption class="talk left"><b>顾客丁</b>这糖粉是冲我白衣服来的吧？</figcaption></figure>
-            <figure class="frame"><img src="art-3.jpg" alt="递湿巾" /><figcaption class="talk"><b>摊主</b>这是见面礼，湿巾是售后。</figcaption></figure>
-            <figure class="frame"><img src="art-3.jpg" alt="吃麻糍" /><figcaption class="talk right"><b>顾客丁</b>售后比产品还贴心，离谱。</figcaption></figure>
+            <figure class="frame"><img src="art-2.jpg" alt="糖粉沾手场景" /><figcaption class="talk left" role="button" tabindex="0" aria-expanded="false"><b>顾客丁</b>这糖粉是冲我白衣服来的吧？<span class="aside">内心戏：这件白衬衫今天替我挡了一切。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
+            <figure class="frame"><img src="art-3.jpg" alt="递湿巾" /><figcaption class="talk" role="button" tabindex="0" aria-expanded="false"><b>摊主</b>这是见面礼，湿巾是售后。<span class="aside">内心戏：一句“售后”，投诉率直接归零。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
+            <figure class="frame"><img src="art-3.jpg" alt="吃麻糍" /><figcaption class="talk right" role="button" tabindex="0" aria-expanded="false"><b>顾客丁</b>售后比产品还贴心，离谱。<span class="aside">内心戏：离谱，但我会带朋友来一起离谱。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
           </div>
         </article>
 
         <!-- EP 5 -->
         <article class="comic-chapter" id="ep5">
-          <div class="chapter-head"><span class="ep">EP.05</span><h3>排队哲学</h3><p>秩序可见：等待牌比鸡汤管用。</p></div>
+          <div class="chapter-head"><span class="ep">EP.05</span><h3>排队哲学</h3><p>秩序可见：等待牌比鸡汤管用。</p><button class="play-dlg" type="button">▶ 连播对白</button></div>
           <div class="comic-row">
-            <figure class="frame"><img src="art-1.jpg" alt="排队" /><figcaption class="talk left"><b>顾客戊</b>这队排得像人生，看不到头。</figcaption></figure>
-            <figure class="frame"><img src="art-1.jpg" alt="等待牌" /><figcaption class="talk"><b>摊主</b>别急，前面那位也在悟。</figcaption></figure>
-            <figure class="frame"><img src="art-2.jpg" alt="有序制作" /><figcaption class="talk right"><b>顾客戊</b>悟了，等待牌比鸡汤有用。</figcaption></figure>
+            <figure class="frame"><img src="art-1.jpg" alt="排队" /><figcaption class="talk left" role="button" tabindex="0" aria-expanded="false"><b>顾客戊</b>这队排得像人生，看不到头。<span class="aside">内心戏：排了十分钟，悟出了三十年。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
+            <figure class="frame"><img src="art-1.jpg" alt="等待牌" /><figcaption class="talk" role="button" tabindex="0" aria-expanded="false"><b>摊主</b>别急，前面那位也在悟。<span class="aside">内心戏：等待牌一立，哲学瞬间变秩序。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
+            <figure class="frame"><img src="art-2.jpg" alt="有序制作" /><figcaption class="talk right" role="button" tabindex="0" aria-expanded="false"><b>顾客戊</b>悟了，等待牌比鸡汤有用。<span class="aside">内心戏：看得见的进度，才治得了焦虑。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
           </div>
         </article>
 
         <!-- EP 6 -->
-        <article class="comic-chapter" id="ep6">
-          <div class="chapter-head"><span class="ep">EP.06</span><h3>回头钩子</h3><p>峰终 + 复购：最后一句才是记忆点。</p></div>
+        <article class="comic-chapter alt-chapter" id="ep6">
+          <div class="chapter-head"><span class="ep">EP.06</span><h3>回头钩子</h3><p>峰终 + 复购：最后一句才是记忆点。</p><button class="play-dlg" type="button">▶ 连播对白</button></div>
           <div class="comic-row">
-            <figure class="frame"><img src="art-3.jpg" alt="顾客拍照" /><figcaption class="talk left"><b>顾客甲</b>发朋友圈能骗几个赞？</figcaption></figure>
-            <figure class="frame"><img src="art-3.jpg" alt="手持麻糍" /><figcaption class="talk"><b>摊主</b>够你明天再来一趟。</figcaption></figure>
-            <figure class="frame"><img src="art-3.jpg" alt="顾客笑着离开" /><figcaption class="talk right"><b>顾客甲</b>那你明早别卖完。</figcaption></figure>
+            <figure class="frame"><img src="art-3.jpg" alt="顾客拍照" /><figcaption class="talk left" role="button" tabindex="0" aria-expanded="false"><b>顾客甲</b>发朋友圈能骗几个赞？<span class="aside">内心戏：先问流量，再问良心。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
+            <figure class="frame"><img src="art-3.jpg" alt="手持麻糍" /><figcaption class="talk" role="button" tabindex="0" aria-expanded="false"><b>摊主</b>够你明天再来一趟。<span class="aside">内心戏：钩子埋好，明早见。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
+            <figure class="frame"><img src="art-3.jpg" alt="顾客笑着离开" /><figcaption class="talk right" role="button" tabindex="0" aria-expanded="false"><b>顾客甲</b>那你明早别卖完。<span class="aside">内心戏：嘴上客气，闹钟已经定好了。</span><i class="tap" aria-hidden="true">＋</i></figcaption></figure>
           </div>
         </article>
       </div>
@@ -127,18 +128,88 @@
     <!-- APPENDIX -->
     <section id="appendix" class="section appendix" data-section-title="结论抽屉">
       <div class="container">
-        <div class="hub-head"><span>结论抽屉</span><h2>笑完之后，三句话收好</h2></div>
+        <div class="hub-head"><span>结论抽屉</span><h2>笑完之后，用图表把账算清</h2></div>
         <div class="takeaway-grid">
           <div class="takeaway"><b>优点</b><p>现做香气 + 料足出片 + 低客单 + 流动灵活。</p></div>
           <div class="takeaway"><b>缺点</b><p>可见线失守：卫生、排队、包装、等待信息全靠猜。</p></div>
           <div class="takeaway"><b>画像</b><p>学生要快和出片，白领要干净便捷，宝妈要放心少糖，街坊要熟脸热乎。</p></div>
           <div class="takeaway"><b>改造</b><p>三块牌 + 卫生三件套 + 带盖桶湿巾 + 排队线 + 收尾湿巾/社群。</p></div>
         </div>
+
+        <!-- DATA BOARD -->
+        <div class="data-board">
+          <div class="board-grid">
+            <figure class="chart-card wide">
+              <figcaption><b>① 体验曲线：峰值靠香气，终值靠湿巾</b><span>5 分制 · 示意</span></figcaption>
+              <div class="chart-wrap">
+                <svg class="line-chart" viewBox="0 0 660 220" role="img" aria-label="改造前后体验曲线对比折线图">
+                  <g class="grid">
+                    <line x1="52" y1="20" x2="626" y2="20"/><line x1="52" y1="50" x2="626" y2="50"/>
+                    <line x1="52" y1="80" x2="626" y2="80"/><line x1="52" y1="110" x2="626" y2="110"/>
+                    <line x1="52" y1="140" x2="626" y2="140"/><line x1="52" y1="170" x2="626" y2="170"/>
+                  </g>
+                  <g class="ytick"><text x="40" y="25">5</text><text x="40" y="55">4</text><text x="40" y="85">3</text><text x="40" y="115">2</text><text x="40" y="145">1</text></g>
+                  <polyline class="ln before" points="76,74 210,110 344,20 478,80 606,116"/>
+                  <polyline class="ln after" points="76,41 210,32 344,20 478,35 606,29"/>
+                  <g class="dot before"><circle cx="76" cy="74" r="4"/><circle cx="210" cy="110" r="4"/><circle cx="344" cy="20" r="4"/><circle cx="478" cy="80" r="4"/><circle cx="606" cy="116" r="4"/></g>
+                  <g class="dot after"><circle cx="76" cy="41" r="4"/><circle cx="210" cy="32" r="4"/><circle cx="344" cy="20" r="4"/><circle cx="478" cy="35" r="4"/><circle cx="606" cy="29" r="4"/></g>
+                  <g class="xtick"><text x="76" y="194">进门</text><text x="210" y="194">挑选</text><text x="344" y="194">现捣</text><text x="478" y="194">拿到手</text><text x="606" y="194">吃完走</text></g>
+                  <text class="anno peak" x="344" y="12">峰值 5.0 · 现捣香气</text>
+                  <text class="anno end" x="560" y="52">终值 1.8 → 4.7</text>
+                </svg>
+              </div>
+              <div class="legend"><span class="key before">改造前</span><span class="key after">改造后</span><button class="chart-toggle" type="button" aria-pressed="false">隐藏改造前</button></div>
+              <p class="chart-note">记忆≈峰值与终点的平均。峰值本来就高，改造主要把“吃完走”的终值从 1.8 拉到 4.7——湿巾、封口贴和一句“明早别卖完”，比多撒一把糖粉更值。</p>
+            </figure>
+
+            <figure class="chart-card">
+              <figcaption><b>② 可见线：看不见 = 不存在</b><span>5 分制 · 示意</span></figcaption>
+              <div class="bars">
+                <div class="bar-row"><span>卫生信任</span><div class="bar-track"><i class="before" style="--w:30%"></i><i class="after" style="--w:90%"></i></div><b>1.5 → 4.5</b></div>
+                <div class="bar-row"><span>排队秩序</span><div class="bar-track"><i class="before" style="--w:36%"></i><i class="after" style="--w:86%"></i></div><b>1.8 → 4.3</b></div>
+                <div class="bar-row"><span>信息清晰</span><div class="bar-track"><i class="before" style="--w:40%"></i><i class="after" style="--w:92%"></i></div><b>2.0 → 4.6</b></div>
+                <div class="bar-row"><span>收尾体面</span><div class="bar-track"><i class="before" style="--w:24%"></i><i class="after" style="--w:94%"></i></div><b>1.2 → 4.7</b></div>
+              </div>
+              <div class="legend mini"><span class="key before">改造前</span><span class="key after">改造后</span></div>
+              <p class="chart-note">做法：手套口罩当面戴、三块牌立起来、带盖脚踏桶 + 湿巾、地面排队箭头、点取分离。四件事都不改变产品，只改变“顾客看见什么”。</p>
+            </figure>
+
+            <figure class="chart-card">
+              <figcaption><b>③ 回本账：约 6 天</b><span>客单 ¥12 · 毛利 60% · 日增 20 份</span></figcaption>
+              <div class="roi-top">
+                <div class="donut" role="img" aria-label="毛利率60%"><span><b>60%</b><small>毛利率</small></span></div>
+                <div class="roi-stats">
+                  <div><span>日增毛利</span><b>¥144</b></div>
+                  <div><span>一次投入</span><b>¥800</b></div>
+                  <div><span>回本周期</span><b>≈6 天</b></div>
+                </div>
+              </div>
+              <div class="payback" aria-label="六天回本进度示意">
+                <div class="pay-day filled" title="第1天 累计 ¥144"><span>D1</span></div>
+                <div class="pay-day filled" title="第2天 累计 ¥288"><span>D2</span></div>
+                <div class="pay-day filled" title="第3天 累计 ¥432"><span>D3</span></div>
+                <div class="pay-day filled" title="第4天 累计 ¥576"><span>D4</span></div>
+                <div class="pay-day filled" title="第5天 累计 ¥720"><span>D5</span></div>
+                <div class="pay-day partial" title="第6天 累计 ¥864，覆盖 ¥800 投入"><span>D6</span></div>
+              </div>
+              <p class="chart-note">算法：12 × 60% × 20 = ¥144/日；800 ÷ 144 ≈ 5.6 天。这是保守示例，需按实际客流与季节修正；集章卡与出炉群带来的复购还没算进去。</p>
+            </figure>
+          </div>
+
+          <div class="logic-flow" aria-label="从现象到指标的推理链">
+            <div class="flow-step"><span class="flow-no">01</span><b>现象</b><p>糖粉沾手、排队看不到头、戴了手套没人信。</p></div>
+            <div class="flow-step"><span class="flow-no">02</span><b>根因</b><p>后台做了，前台看不见：可见线断在“信息、秩序、卫生、收尾”。</p></div>
+            <div class="flow-step"><span class="flow-no">03</span><b>对策</b><p>三块牌 + 卫生三件套 + 排队线 + 湿巾封口贴 + 收尾话术。</p></div>
+            <div class="flow-step"><span class="flow-no">04</span><b>指标</b><p>等待时长↓、卫生信任↑、终值情绪↑、复购率↑、分享率↑。</p></div>
+          </div>
+          <p class="data-disclaimer">图表数值为基于项目场景的示意测算，用于展示推理与优先级，不代表实测数据。</p>
+        </div>
+
         <details class="drawer">
-          <summary>展开：完整清单与 ROI（文字版）</summary>
+          <summary>展开：完整清单与指标口径（文字版）</summary>
           <div class="drawer-body">
             <p><b>微改造清单：</b>价格/糖度/等待牌；手套口罩与清洁打卡；带盖脚踏桶与湿巾；排队箭头与点取分离；防油袋封口贴；现捣话术与收尾湿巾；集章卡与出炉群。</p>
-            <p><b> ROI 示例：</b>客单 ¥12、毛利 60%、日均多卖 20 份 → 日增毛利 ¥144；一次性投入约 ¥800，约 6 天回本（需按实际客流与季节修正）。</p>
+            <p><b>ROI 示例：</b>客单 ¥12、毛利 60%、日均多卖 20 份 → 日增毛利 ¥144；一次性投入约 ¥800，约 6 天回本（需按实际客流与季节修正）。</p>
             <p><b>指标：</b>等待时长、卫生信任、峰终情绪、NPS、复购率、分享率；出餐速度、损耗率、清台耗时、可见线杂乱点。</p>
           </div>
         </details>
@@ -155,7 +226,7 @@
     </section>
   </main>
 
-  <footer class="footer"><div class="container">方法来源：《用AI优化“万州烤鱼”用餐体验》 · 漫画对白为场景化演绎 · 图片为 AI 生成的同场景插画</div></footer>
+  <footer class="footer"><div class="container">方法来源：《用AI优化“万州烤鱼”用餐体验》 · 漫画对白为场景化演绎 · 图片为 AI 生成的同场景插画 · 图表为示意测算</div></footer>
   <div class="mode-hint" id="modeHint">按 ← → 翻页 · 按 Esc 退出演示模式</div>
 </body>
 </html>
